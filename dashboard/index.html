@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NR LOCATION INTELLIGENCE</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="brand">NR <span>LOCATION INTELLIGENCE</span></div><div id="status" class="pill">Connecting…</div></header>
+<main>
+<section class="hero"><div><p class="eyebrow">NETWORK-BASED LOCATION RESEARCH</p><h1>Location dashboard</h1><p class="muted">Approximate public-IP location only. GPS permission is not requested.</p></div><button id="refresh">Refresh</button></section>
+<section class="stats">
+<article><small>CONNECTION</small><strong id="connection">Checking</strong></article>
+<article><small>LOCATION SOURCE</small><strong id="source">IP geolocation</strong></article>
+<article><small>COUNTRY / REGION</small><strong id="region">—</strong></article>
+<article><small>LAST UPDATED</small><strong id="updated">—</strong></article>
+</section>
+<section class="mapcard"><div class="maphead"><div><h2>Detected approximate area</h2><p id="place" class="muted">Waiting for network lookup…</p></div><a id="maps" class="button disabled" target="_blank" rel="noopener">Open in Google Maps ↗</a></div><div id="map"></div><p class="disclaimer" id="accuracy">Coordinates are approximate and may represent your ISP, carrier gateway, or VPN—not your phone.</p></section>
+<section class="details"><h2>Detection details</h2><div class="detailgrid"><div><small>Public IP</small><b id="ip">—</b></div><div><small>Coordinates</small><b id="coords">—</b></div><div><small>ISP / Organization</small><b id="isp">—</b></div><div><small>Timezone</small><b id="timezone">—</b></div></div></section>
+<footer>NR LOCATION INTELLIGENCE · No GPS permission · No device identifier · Refreshes every 60 seconds</footer>
+</main>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script src="app.js"></script>
+</body></html>
